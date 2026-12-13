@@ -234,7 +234,7 @@
           <object class="GtkFrame">
             <property name="child">
               <object class="GtkImage">
-                <property name="file">/home/boen/Documents/Code/vls/img/plane1.png</property>
+                <property name="file">img/plane1.png</property>
                 <property name="pixel-size">824</property>
               </object>
             </property>
